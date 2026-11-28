@@ -21,7 +21,8 @@ const WHATSAPP_LINK =
   );
 
 export const metadata: Metadata = {
-  title: "نشتري سيارتك المصدومة والتشليح في مكة المكرمة كاش فوري | 0562117196",
+  title:
+    "نشتري سيارتك المصدومة والتشليح في مكة المكرمة كاش فوري | 0562117196",
   description:
     "تبي تبيع سيارتك المصدومة أو المتعطلة في مكة؟ نشتريها بأعلى سعر كاش في الشرائع والعزيزية وكافة أحياء مكة مع سطحة مجانية وإسقاط نظامي عبر أبشر (الاستمارة سارية أو منتهية): 0562117196",
   keywords: [
@@ -38,7 +39,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "نشتري سيارتك المصدومة والتشليح في مكة المكرمة كاش | 0562117196",
     description:
-      "شراء وتثمين السيارات المصدومة والتالفة في مكة المكرمة مع سطحة مجانية وإجراءات نظامية عبر أبشر. اتصل: 0562117196",
+      "شراء وتثمين السيارات المصدومة والتالفة في مكة المكرمة مع سطحة مجانية وإجراءات نظامية عبر أبشر (الاستمارة سارية أو منتهية). اتصل: 0562117196",
     url: "https://ba3hacash.com/makkah",
     siteName: "بيعها كاش لشراء السيارات المصدومة والتشليح",
     locale: "ar_SA",
@@ -71,8 +72,8 @@ const SERVICES_MAKKAH = [
     desc: "سواء كانت سيارتك مصدومة من الأمام أو الخلف أو متضررة من حادث مروري في مكة، نعاينها في موقعك ونشتريها فوراً دون الحاجة لإصلاحها.",
   },
   {
-    title: "شراء سيارات متعطلة وبدون فحص أو استمارة",
-    desc: "نشتري السيارات المتعطلة في المكينة أو الجيربوكس والسيارات المتوقفة أو منتهية الاستمارة في مكة المكرمة مع التكفل الكامل بإجراءات أبشر.",
+    title: "شراء سيارات متعطلة وإسقاط لوحات عبر أبشر بمكة",
+    desc: "نشتري السيارات المتعطلة في المكينة أو الجيربوكس والسيارات المتوقفة في مكة المكرمة بإجراءات نظامية عبر أبشر (سواء كانت الاستمارة سارية أو منتهية).",
   },
 ];
 
@@ -87,11 +88,11 @@ const FAQS_MAKKAH = [
   },
   {
     q: "هل تقومون بإسقاط اللوحات ونقل الملكية فوراً في مكة المكرمة؟",
-    a: "نعم بالتأكيد، نتولى إنهاء إجراءات إسقاط اللوحات والمركبة رسمياً عبر منصة أبشر في نفس يوم الشراء دون أي رسوم إضافية على المالك.",
+    a: "نعم بالتأكيد، نتولى إنهاء إجراءات إسقاط اللوحات والمركبة رسمياً عبر منصة أبشر في نفس يوم الشراء دون أي رسوم إضافية (سواء كانت الاستمارة سارية أو منتهية الصلاحية).",
   },
   {
     q: "هل تشترون السيارات ذات المكينة المخبطة أو القير العطلان في مكة؟",
-    a: "نعم، نشتري جميع السيارات المتعطلة ميكانيكياً أو كهربائياً والسيارات القديمة والسكراب في مكة المكرمة بأفضل سعر نقدي فوري.",
+    a: "نعم، نشتري جميع السيارات المتعطلة ميكانيكياً أو كهربائياً والسيارات القديمة والسكراب في مكة المكرمة بأفضل سعر نقدي فوري مع سطحة مجانية.",
   },
 ];
 
@@ -104,7 +105,7 @@ export default function MakkahLandingPage() {
         "@id": "https://ba3hacash.com/makkah#service",
         name: "تشليح مكة وشراء سيارات مصدومة وتالفة في مكة المكرمة — بيعها كاش",
         description:
-          "خدمة شراء السيارات المصدومة والتالفة والمتعطلة وتشليح السيارات في مكة المكرمة (الشرائع، العزيزية، العوالي، المعابدة، النوارية) بأعلى سعر كاش فوري مع سطحة مجانية وإسقاط لوحات عبر أبشر.",
+          "خدمة شراء السيارات المصدومة والتالفة والمتعطلة والسكراب في مكة المكرمة (الشرائع، العزيزية، العوالي، المعابدة، النوارية) بأعلى سعر كاش فوري مع سطحة مجانية وإسقاط لوحات عبر أبشر.",
         provider: {
           "@id": "https://ba3hacash.com/#autodealer",
         },
@@ -153,7 +154,7 @@ export default function MakkahLandingPage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
 
-      <main
+      <div
         dir="rtl"
         className="min-h-screen bg-[#F8FAFC] text-slate-900 pt-28 pb-16"
       >
@@ -196,7 +197,7 @@ export default function MakkahLandingPage() {
 
             <p className="mt-5 text-base sm:text-lg leading-relaxed text-slate-600 max-w-3xl">
               هل لديك سيارة مصدومة أو تالفة أو متعطلة وتبحث عن{" "}
-              <strong>أفضل تشليح لشراء السيارات في مكة المكرمة</strong>؟ في{" "}
+              <strong>أرقام تشليح مكة لشراء السيارات</strong>؟ في{" "}
               <strong>بيعها كاش</strong> نشتري جميع أنواع السيارات المصدومة
               والتالفة والسكراب في{" "}
               <strong>
@@ -204,7 +205,13 @@ export default function MakkahLandingPage() {
               </strong>{" "}
               بأعلى سعر كاش فوري خلال 30 دقيقة، مع <strong>سطحة مجانية</strong>{" "}
               من أمام منزلك وإنهاء إجراءات نقل الملكية و
-              <strong>إسقاط اللوحات الفوري عبر أبشر</strong>.
+              <Link
+                href="/isqat-lohat"
+                className="text-[#0284C7] underline font-semibold"
+              >
+                إسقاط اللوحات الفوري عبر أبشر
+              </Link>{" "}
+              (سواء كانت الاستمارة سارية أو منتهية).
             </p>
 
             {/* CTA Buttons */}
@@ -264,7 +271,7 @@ export default function MakkahLandingPage() {
                     إسقاط لوحات فوري عبر أبشر
                   </h2>
                   <p className="text-xs text-slate-500 mt-0.5">
-                    إخلاء مسؤولية المالك رسمياً في نفس اليوم بدون رسوم
+                    إخلاء مسؤولية في نفس اليوم (الاستمارة سارية أو منتهية)
                   </p>
                 </div>
               </div>
@@ -353,36 +360,72 @@ export default function MakkahLandingPage() {
               ))}
             </div>
 
-            <div className="mt-8 pt-6 border-t border-slate-200 flex flex-col sm:flex-row items-center justify-between gap-4">
-              <p className="text-sm font-bold text-slate-700">
-                جاهز لبيع سيارتك المصدومة أو التشليح في مكة المكرمة اليوم؟
-              </p>
-              <div className="flex flex-wrap items-center gap-3">
-                <a
-                  href={WHATSAPP_LINK}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="rounded-full bg-[#16a34a] px-6 py-2.5 text-sm font-bold text-white hover:bg-[#15803d] transition-all"
-                >
-                  تواصل واتساب الآن
-                </a>
-                <Link
-                  href="/taif"
-                  className="rounded-full border border-sky-200 bg-sky-50 px-5 py-2.5 text-sm font-semibold text-[#0284C7] hover:bg-sky-100 transition-all"
-                >
-                  فرع الطائف
+            <div className="mt-8 pt-6 border-t border-slate-200 flex flex-col gap-4">
+              <div className="flex flex-wrap items-center gap-2.5 text-xs sm:text-sm text-slate-600">
+                <span className="font-bold text-slate-800">أدلة وخدمات تهمك:</span>
+                <Link href="/isqat-lohat" className="text-[#0284C7] hover:underline">
+                  إسقاط اللوحات الفوري عبر أبشر
                 </Link>
+                <span>•</span>
                 <Link
-                  href="/"
-                  className="rounded-full border border-slate-300 bg-white px-5 py-2.5 text-sm font-semibold text-slate-700 hover:bg-slate-50 transition-all"
+                  href="/blog/sell-scrap-old-cars"
+                  className="text-[#0284C7] hover:underline"
                 >
-                  العودة للرئيسية
+                  شراء سيارات سكراب وقديمة كاش
                 </Link>
+                <span>•</span>
+                <Link
+                  href="/blog/sell-broken-car-from-home"
+                  className="text-[#0284C7] hover:underline"
+                >
+                  بيع السيارة العطلانة من أمام المنزل
+                </Link>
+                <span>•</span>
+                <Link
+                  href="/scrap-car-brands"
+                  className="text-[#0284C7] hover:underline"
+                >
+                  الماركات التي نشتريها
+                </Link>
+              </div>
+
+              <div className="flex flex-col sm:flex-row items-center justify-between gap-4 pt-2">
+                <p className="text-sm font-bold text-slate-700">
+                  تصفح أيضاً فروعنا الأخرى في المنطقة الغربية:
+                </p>
+                <div className="flex flex-wrap items-center gap-3">
+                  <a
+                    href={WHATSAPP_LINK}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="rounded-full bg-[#16a34a] px-6 py-2.5 text-sm font-bold text-white hover:bg-[#15803d] transition-all"
+                  >
+                    تواصل واتساب الآن
+                  </a>
+                  <Link
+                    href="/jeddah"
+                    className="rounded-full border border-sky-200 bg-sky-50 px-5 py-2.5 text-sm font-semibold text-[#0284C7] hover:bg-sky-100 transition-all"
+                  >
+                    فرع جدة
+                  </Link>
+                  <Link
+                    href="/taif"
+                    className="rounded-full border border-sky-200 bg-sky-50 px-5 py-2.5 text-sm font-semibold text-[#0284C7] hover:bg-sky-100 transition-all"
+                  >
+                    فرع الطائف
+                  </Link>
+                  <Link
+                    href="/"
+                    className="rounded-full border border-slate-300 bg-white px-5 py-2.5 text-sm font-semibold text-slate-700 hover:bg-slate-50 transition-all"
+                  >
+                    العودة للرئيسية
+                  </Link>
+                </div>
               </div>
             </div>
           </div>
         </section>
-      </main>
+      </div>
     </>
   );
 }
