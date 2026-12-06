@@ -385,6 +385,13 @@ export default function TaifLandingPage() {
                 </Link>
                 <span>•</span>
                 <Link
+                  href="/blog/sell-damaged-car-taif"
+                  className="text-[#0284C7] hover:underline"
+                >
+                  دليل بيع سيارتك المصدومة في الطائف بالتفصيل
+                </Link>
+                <span>•</span>
+                <Link
                   href="/scrap-car-brands"
                   className="text-[#0284C7] hover:underline"
                 >
