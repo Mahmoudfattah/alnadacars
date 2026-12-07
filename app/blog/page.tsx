@@ -374,6 +374,21 @@ export default function Ba3haCashBlogPage() {
                   وإسقاط لوحاتها في الطائف.
                 </p>
               </Link>
+              <Link
+                href="/blog/sell-damaged-car-makkah"
+                className="group block rounded-2xl border border-slate-200 bg-slate-50/80 p-5 hover:border-[#0284C7] hover:bg-sky-50/40 transition-all"
+              >
+                <span className="inline-block text-xs font-bold text-[#0284C7] mb-1.5">
+                  دليل بيع السيارات المصدومة في مكة
+                </span>
+                <h3 className="text-base sm:text-lg font-extrabold text-slate-900 group-hover:text-[#0284C7] transition-colors">
+                  بيع سيارتك المصدومة في مكة — أعلى سعر كاش وسحب مجاني
+                </h3>
+                <p className="mt-1.5 text-sm text-slate-600">
+                  تعرّف على تقييم السيارة المصدومة وخطوات بيعها كاش وسحبها من
+                  موقعك وإسقاط لوحاتها في مكة.
+                </p>
+              </Link>
             </div>
           </div>
         </article>

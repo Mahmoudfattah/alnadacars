@@ -71,5 +71,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly",
       priority: 0.75,
     },
+    {
+      url: `${baseUrl}/blog/sell-damaged-car-makkah`,
+      lastModified: new Date("2026-12-07"),
+      changeFrequency: "monthly",
+      priority: 0.75,
+    },
   ];
 }

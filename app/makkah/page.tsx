@@ -382,6 +382,13 @@ export default function MakkahLandingPage() {
                 </Link>
                 <span>•</span>
                 <Link
+                  href="/blog/sell-damaged-car-makkah"
+                  className="text-[#0284C7] hover:underline"
+                >
+                  بيع سيارتك المصدومة في مكة
+                </Link>
+                <span>•</span>
+                <Link
                   href="/scrap-car-brands"
                   className="text-[#0284C7] hover:underline"
                 >
