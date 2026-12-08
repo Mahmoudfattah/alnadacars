@@ -389,6 +389,22 @@ export default function Ba3haCashBlogPage() {
                   موقعك وإسقاط لوحاتها في مكة.
                 </p>
               </Link>
+              <Link
+                href="/blog/scrap-car-brands-value"
+                className="group block rounded-2xl border border-slate-200 bg-slate-50/80 p-5 hover:border-[#0284C7] hover:bg-sky-50/40 transition-all"
+              >
+                <span className="inline-block text-xs font-bold text-[#0284C7] mb-1.5">
+                  دليل قيمة ماركات السيارات السكراب
+                </span>
+                <h3 className="text-base sm:text-lg font-extrabold text-slate-900 group-hover:text-[#0284C7] transition-colors">
+                  أكثر ماركات السيارات السكراب طلبًا في السعودية — قيمتها
+                  وكيف تبيعها
+                </h3>
+                <p className="mt-1.5 text-sm text-slate-600">
+                  تعرّف على تأثير الماركة والموديل وحالة السيارة في تقييم
+                  السكراب وخطوات بيعها.
+                </p>
+              </Link>
             </div>
           </div>
         </article>

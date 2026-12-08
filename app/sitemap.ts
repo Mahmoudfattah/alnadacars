@@ -77,5 +77,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly",
       priority: 0.75,
     },
+    {
+      url: `${baseUrl}/blog/scrap-car-brands-value`,
+      lastModified: new Date("2026-12-08"),
+      changeFrequency: "monthly",
+      priority: 0.75,
+    },
   ];
 }

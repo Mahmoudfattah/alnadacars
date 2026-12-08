@@ -185,6 +185,14 @@ export default function ScrapCarBrandsPage() {
               سواء كانت سيارتك تويوتا، هيونداي، كيا، جمس، فورد، أو سيارة صينية
               تعرضت لحادث مروري أو عطل ميكانيكي كبير في المكينة أو القير؛ نحن نقدر
               القيمة الفعلية لماركة سيارتك وموديلها ولا نسعرها كحديد سكراب فقط.
+              تعرف على{" "}
+              <Link
+                href="/blog/scrap-car-brands-value"
+                className="text-[#0284C7] underline font-semibold"
+              >
+                أكثر ماركات السيارات السكراب طلبًا وقيمتها
+              </Link>
+              .
             </p>
 
             {/* CTA Buttons */}
