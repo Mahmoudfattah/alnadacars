@@ -211,6 +211,16 @@ export default function TaifLandingPage() {
               </Link>{" "}
               (سواء كانت الاستمارة سارية أو منتهية).
             </p>
+            <p className="mt-3 text-sm sm:text-base leading-relaxed text-slate-600 max-w-3xl">
+              للمزيد عن الإجراءات المتاحة، تعرّف على{" "}
+              <Link
+                href="/isqat-lohat"
+                className="text-[#0284C7] underline font-semibold"
+              >
+                اسقاط مركبات فوري بالطائف
+              </Link>
+              .
+            </p>
 
             {/* CTA Buttons */}
             <div className="mt-8 flex flex-col sm:flex-row items-center gap-4">

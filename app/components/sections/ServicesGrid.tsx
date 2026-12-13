@@ -195,6 +195,16 @@ export default function ServicesGrid() {
         <p className="max-w-[560px] three text-[15.5px] services-description leading-[1.8] text-[var(--color-ink-soft)]">
           سواء كانت سيارتك قديمة، سيارة اسكراب، أو مصدومة للبيع في جدة أو مكة المكرمة أو الطائف، نقدّم لك أعلى سعر فوري نقداً مع سطحة مجانية.
         </p>
+        <p className="max-w-[560px] text-sm leading-[1.8] text-[var(--color-ink-soft)]">
+          نساعدك أيضاً في{" "}
+          <Link
+            href="/isqat-lohat"
+            className="text-blue-700 underline font-semibold"
+          >
+            إسقاط لوحات السيارات عبر أبشر
+          </Link>
+          .
+        </p>
 
         {/* Cards Container */}
         <div className="mt-20 grid w-full grid-cols-1 items-center gap-12 md:grid-cols-3 md:gap-6">
