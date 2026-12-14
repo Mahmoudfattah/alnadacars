@@ -4,6 +4,7 @@ import Script from "next/script";
 import "./globals.css";
 import Navbar from "./components/layout/Navbar";
 import StickyMobileBar from "./components/layout/StickyMobileBar";
+import WhatsAppLinkManager from "./components/layout/WhatsAppLinkManager";
 
 /* Display font — headings, hero, CTAs */
 const cairo = Cairo({
@@ -192,6 +193,7 @@ export default function RootLayout({
         )}
 
         <Navbar />
+        <WhatsAppLinkManager />
         <main>{children}</main>
         <StickyMobileBar />
       </body>

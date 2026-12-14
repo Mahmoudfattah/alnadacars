@@ -3,6 +3,7 @@
 import { useState } from "react";
 import Link from "next/link";
 import { Code2, Globe, MessageCircle, Phone } from "lucide-react";
+import { getPrefilledWhatsAppUrl } from "../../lib/whatsapp";
 
 const WHATSAPP_NUMBER = "966562117196";
 const PHONE_NUMBERS = ["056 211 7196", "0532449975", "0561849429"];
@@ -76,13 +77,12 @@ export default function ContactFooter() {
       );
     }
 
-    const message = `مرحباً، أريد تقييم سيارتي:%0Aالاسم: ${encodeURIComponent(
-      name,
-    )}%0Aرقم الجوال: ${encodeURIComponent(
-      phone,
-    )}%0Aتفاصيل السيارة: ${encodeURIComponent(carInfo)}`;
+    const whatsappUrl = getPrefilledWhatsAppUrl(window.location.pathname, {
+      pageTitle: document.title,
+      additionalDetails: `الاسم: ${name}\nرقم الجوال: ${phone}\nتفاصيل السيارة: ${carInfo}`,
+    });
 
-    window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${message}`, "_blank");
+    window.open(whatsappUrl, "_blank");
   };
 
   return (

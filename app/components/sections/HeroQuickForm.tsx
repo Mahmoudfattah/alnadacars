@@ -11,8 +11,8 @@ import {
   Check,
   ArrowUpLeft,
 } from "lucide-react";
+import { getPrefilledWhatsAppUrl } from "../../lib/whatsapp";
 
-const WHATSAPP_NUMBER = "966562117196";
 const CITIES = ["جدة", "مكة المكرمة", "الطائف"];
 
 export default function HeroQuickForm() {
@@ -40,18 +40,16 @@ export default function HeroQuickForm() {
       );
     }
 
-    const msg =
-      `السلام عليكم، أرغب في تثمين وبيع سيارتي:\n` +
-      `نوع السيارة والموديل: ${carModel}\n` +
-      `المدينة: ${city}\n` +
-      `رقم الجوال: ${phone}\n` +
-      `الإقرار النظامي: الاستمارة سارية والمبايعة/الإسقاط نظامي عبر أبشر.`;
+    const whatsappUrl = getPrefilledWhatsAppUrl(window.location.pathname, {
+      pageTitle: document.title,
+      carModel,
+      city,
+      additionalDetails:
+        `رقم الجوال: ${phone}\n` +
+        "الإقرار النظامي: الاستمارة سارية والمبايعة/الإسقاط نظامي عبر أبشر.",
+    });
 
-    window.open(
-      `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(msg)}`,
-      "_blank",
-      "noopener,noreferrer",
-    );
+    window.open(whatsappUrl, "_blank", "noopener,noreferrer");
   };
 
   return (
