@@ -1,6 +1,7 @@
 // app/blog/page.tsx (مشروع ba3hacash.com)
 import type { Metadata } from "next";
 import Link from "next/link";
+import { appendWhatsAppSourceMarker } from "../lib/whatsapp";
 import {
   Phone,
   MessageCircle,
@@ -17,11 +18,13 @@ import {
 
 const PHONE_DISPLAY = "0562117196";
 const PHONE_TEL = "+966562117196";
-const WHATSAPP_LINK =
+const WHATSAPP_LINK = appendWhatsAppSourceMarker(
   "https://wa.me/966562117196?text=" +
-  encodeURIComponent(
+    encodeURIComponent(
     "السلام عليكم، قرأت دليل بيع السيارات المصدومة في مدونة بيعها كاش وأرغب في تقييم سيارتي",
-  );
+    ),
+  "/blog",
+);
 
 export const metadata: Metadata = {
   title: "كيف تبيع سيارتك المصدومة بأعلى سعر كاش وإسقاط لوحاتها؟ | 0562117196",

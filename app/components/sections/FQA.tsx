@@ -2,6 +2,12 @@
 
 import { useState } from "react";
 import { ChevronDown, MessageCircle } from "lucide-react";
+import { appendWhatsAppSourceMarker } from "../../lib/whatsapp";
+
+const WHATSAPP_URL = appendWhatsAppSourceMarker(
+  "https://wa.me/966562117196",
+  "/",
+);
 
 interface FAQItem {
   question: string;
@@ -152,7 +158,7 @@ export default function FAQ() {
 
             {/* WhatsApp CTA */}
             <a
-              href="https://wa.me/966562117196"
+              href={WHATSAPP_URL}
               target="_blank"
               rel="noopener noreferrer"
               aria-label="تواصل معنا عبر واتساب لتقييم سيارتك"

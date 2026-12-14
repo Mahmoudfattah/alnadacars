@@ -1,6 +1,7 @@
 // app/scrap-car-brands/page.tsx (مشروع ba3hacash.com)
 import type { Metadata } from "next";
 import Link from "next/link";
+import { appendWhatsAppSourceMarker } from "../lib/whatsapp";
 import {
   Phone,
   MessageCircle,
@@ -15,11 +16,13 @@ import {
 
 const PHONE_DISPLAY = "0562117196";
 const PHONE_TEL = "+966562117196";
-const WHATSAPP_LINK =
+const WHATSAPP_LINK = appendWhatsAppSourceMarker(
   "https://wa.me/966562117196?text=" +
-  encodeURIComponent(
+    encodeURIComponent(
     "السلام عليكم، أرغب في تثمين وبيع سيارتي المصدومة حسب الماركة والموديل",
-  );
+    ),
+  "/scrap-car-brands",
+);
 
 export const metadata: Metadata = {
   title:

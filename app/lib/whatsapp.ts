@@ -31,6 +31,30 @@ function getPageLabel(pathname: string, pageTitle = "") {
   return titleLabel || "الصفحة";
 }
 
+export function appendWhatsAppSourceMarker(
+  href: string,
+  pathname: string,
+  pageTitle = "",
+) {
+  const url = new URL(href);
+  if (url.hostname !== "wa.me" || url.pathname !== `/${WHATSAPP_NUMBER}`) {
+    return href;
+  }
+
+  const message =
+    url.searchParams.get("text") ||
+    "السلام عليكم، عندي سيارة أبغى أبيعها. النوع والموديل: ... الحالة: ... المدينة: ...";
+  const messageWithoutMarker = message
+    .replace(/\s*\[المصدر:\s*[^\]]+\]\s*$/u, "")
+    .trimEnd();
+
+  url.searchParams.set(
+    "text",
+    `${messageWithoutMarker} [المصدر: ${getPageLabel(pathname, pageTitle)}]`,
+  );
+  return url.toString();
+}
+
 export function getPrefilledWhatsAppUrl(
   pathname: string,
   options: {

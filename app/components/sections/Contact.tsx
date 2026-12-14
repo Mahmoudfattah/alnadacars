@@ -1,9 +1,13 @@
 "use client";
 
 import { useState } from "react";
+import { usePathname } from "next/navigation";
 import Link from "next/link";
 import { Code2, Globe, MessageCircle, Phone } from "lucide-react";
-import { getPrefilledWhatsAppUrl } from "../../lib/whatsapp";
+import {
+  appendWhatsAppSourceMarker,
+  getPrefilledWhatsAppUrl,
+} from "../../lib/whatsapp";
 
 const WHATSAPP_NUMBER = "966562117196";
 const PHONE_NUMBERS = ["056 211 7196", "0532449975", "0561849429"];
@@ -58,6 +62,7 @@ export default function ContactFooter() {
   const [name, setName] = useState("");
   const [phone, setPhone] = useState("");
   const [carInfo, setCarInfo] = useState("");
+  const pathname = usePathname() || "/";
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
@@ -165,7 +170,14 @@ export default function ContactFooter() {
                 {CONTACT_METHODS.map((method) => (
                   <a
                     key={method.title}
-                    href={method.action}
+                    href={
+                      method.action.startsWith("https://wa.me/")
+                        ? appendWhatsAppSourceMarker(
+                            method.action,
+                            pathname,
+                          )
+                        : method.action
+                    }
                     target={
                       method.action.startsWith("http") ? "_blank" : undefined
                     }

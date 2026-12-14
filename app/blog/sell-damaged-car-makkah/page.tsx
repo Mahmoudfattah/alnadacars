@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { appendWhatsAppSourceMarker } from "../../lib/whatsapp";
 import {
   ArrowRight,
   BookOpen,
@@ -9,9 +10,11 @@ import {
 } from "lucide-react";
 
 const PHONE_DISPLAY = "0562117196";
-const WHATSAPP_LINK =
+const WHATSAPP_LINK = appendWhatsAppSourceMarker(
   "https://wa.me/966562117196?text=" +
-  encodeURIComponent("السلام عليكم، أرغب في بيع سيارتي المصدومة في مكة");
+    encodeURIComponent("السلام عليكم، أرغب في بيع سيارتي المصدومة في مكة"),
+  "/blog/sell-damaged-car-makkah",
+);
 
 export const metadata: Metadata = {
   title: "بيع سيارتك المصدومة في مكة — أعلى سعر كاش وسحب مجاني من موقعك | 0562117196",

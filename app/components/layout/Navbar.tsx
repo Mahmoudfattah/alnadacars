@@ -4,6 +4,7 @@ import { useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { Menu, X, Phone, MessageCircle } from "lucide-react";
+import WhatsAppLink from "./WhatsAppLink";
 
 const NAV_LINKS = [
   { label: "من نحن", href: "/#about" },
@@ -82,14 +83,14 @@ export default function Navbar() {
 
           {/* Desktop CTA */}
           <div className="hidden justify-end md:flex">
-            <a
+            <WhatsAppLink
               href={WHATSAPP_URL}
               target="_blank"
               rel="noopener noreferrer"
               className="btn inline-flex shrink-0 items-center gap-2 rounded-(--radius-pill) bg-(--color-cta) px-4 py-2 text-xs font-semibold text-white transition-all hover:-translate-y-0.5 hover:bg-(--color-cta-hover) hover:shadow-md min-[940px]:px-6 min-[940px]:py-2.5 min-[940px]:text-sm"
             >
               تواصل معنا
-            </a>
+            </WhatsAppLink>
           </div>
 
           {/* Mobile Hamburger Button */}
@@ -148,7 +149,7 @@ export default function Navbar() {
                 <Phone size={15} className="text-sky-400" />
                 <span dir="ltr">{PHONE_DISPLAY}</span>
               </a>
-              <a
+              <WhatsAppLink
                 href={WHATSAPP_URL}
                 target="_blank"
                 rel="noopener noreferrer"
@@ -157,7 +158,7 @@ export default function Navbar() {
               >
                 <MessageCircle size={15} />
                 <span>واتساب فوري</span>
-              </a>
+              </WhatsAppLink>
             </div>
           </div>
         )}

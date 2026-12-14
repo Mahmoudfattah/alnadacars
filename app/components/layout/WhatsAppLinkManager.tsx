@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect } from "react";
-import { getPrefilledWhatsAppUrl } from "../../lib/whatsapp";
+import { appendWhatsAppSourceMarker } from "../../lib/whatsapp";
 
 function isSiteWhatsAppLink(anchor: HTMLAnchorElement) {
   return (
@@ -14,9 +14,11 @@ export default function WhatsAppLinkManager() {
     const updateAnchor = (anchor: HTMLAnchorElement) => {
       if (!isSiteWhatsAppLink(anchor)) return;
 
-      const url = getPrefilledWhatsAppUrl(window.location.pathname, {
-        pageTitle: document.title,
-      });
+      const url = appendWhatsAppSourceMarker(
+        anchor.href,
+        window.location.pathname,
+        document.title,
+      );
 
       if (anchor.href !== url) anchor.href = url;
     };

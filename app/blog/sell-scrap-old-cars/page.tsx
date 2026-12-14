@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { appendWhatsAppSourceMarker } from "../../lib/whatsapp";
 import {
   Phone,
   MessageCircle,
@@ -17,11 +18,13 @@ import {
 
 const PHONE_DISPLAY = "0562117196";
 const PHONE_TEL = "+966562117196";
-const WHATSAPP_LINK =
+const WHATSAPP_LINK = appendWhatsAppSourceMarker(
   "https://wa.me/966562117196?text=" +
-  encodeURIComponent(
+    encodeURIComponent(
     "السلام عليكم، قرأت مقال بيع السيارات السكراب والقديمة في بيعها كاش وأرغب في تثمين سيارتي",
-  );
+    ),
+  "/blog/sell-scrap-old-cars",
+);
 
 export const metadata: Metadata = {
   title: "شراء سيارات سكراب وقديمة بجدة ومكة والطائف كاش فوري | 0562117196",

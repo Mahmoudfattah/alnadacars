@@ -1,6 +1,7 @@
 "use client";
 
 import { Phone, MessageCircle } from "lucide-react";
+import WhatsAppLink from "./WhatsAppLink";
 
 const PHONE_TEL = "tel:+966562117196";
 const WHATSAPP_URL =
@@ -49,7 +50,7 @@ export default function StickyMobileBar() {
         </a>
 
         {/* زر الواتساب */}
-        <a
+        <WhatsAppLink
           href={WHATSAPP_URL}
           target="_blank"
           rel="noopener noreferrer"
@@ -63,7 +64,7 @@ export default function StickyMobileBar() {
           </span>
           <MessageCircle className="h-4 w-4 shrink-0 fill-white/15" />
           <span>واتساب فوري</span>
-        </a>
+        </WhatsAppLink>
       </div>
     </div>
   );

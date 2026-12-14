@@ -409,6 +409,7 @@
 
 import type { Metadata } from "next";
 import Link from "next/link";
+import { appendWhatsAppSourceMarker } from "../lib/whatsapp";
 import {
   Phone,
   MessageCircle,
@@ -424,11 +425,13 @@ import {
 
 const PHONE_DISPLAY = "0562117196";
 const PHONE_TEL = "+966562117196";
-const WHATSAPP_LINK =
+const WHATSAPP_LINK = appendWhatsAppSourceMarker(
   "https://wa.me/966562117196?text=" +
-  encodeURIComponent(
+    encodeURIComponent(
     "السلام عليكم، لدي سيارة بها عطل ميكانيكي (مكينة / قير) وأرغب في معرفة سعر شرائها بحالتها",
-  );
+    ),
+  "/broken-engine-cars",
+);
 
 export const metadata: Metadata = {
   title:
