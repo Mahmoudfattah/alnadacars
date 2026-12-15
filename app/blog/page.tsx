@@ -408,6 +408,21 @@ export default function Ba3haCashBlogPage() {
                   السكراب وخطوات بيعها.
                 </p>
               </Link>
+              <Link
+                href="/blog/tashleeh-jeddah-makkah-taif"
+                className="group block rounded-2xl border border-slate-200 bg-slate-50/80 p-5 hover:border-[#0284C7] hover:bg-sky-50/40 transition-all"
+              >
+                <span className="inline-block text-xs font-bold text-[#0284C7] mb-1.5">
+                  دليل شراء سيارات التشليح
+                </span>
+                <h3 className="text-base sm:text-lg font-extrabold text-slate-900 group-hover:text-[#0284C7] transition-colors">
+                  شراء سيارات تشليح في جدة ومكة والطائف بأعلى سعر كاش
+                </h3>
+                <p className="mt-1.5 text-sm text-slate-600">
+                  تعرف على طريقة تقييم سيارات التشليح وترتيب السحب المجاني
+                  وإتمام البيع في المدن الثلاث.
+                </p>
+              </Link>
             </div>
           </div>
         </article>

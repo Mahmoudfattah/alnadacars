@@ -205,6 +205,16 @@ export default function ServicesGrid() {
           </Link>
           .
         </p>
+        <p className="max-w-[560px] text-sm leading-[1.8] text-[var(--color-ink-soft)]">
+          اقرأ دليل{" "}
+          <Link
+            href="/blog/tashleeh-jeddah-makkah-taif"
+            className="text-blue-700 underline font-semibold"
+          >
+            شراء سيارات تشليح في جدة ومكة والطائف
+          </Link>{" "}
+          لمعرفة خطوات التقييم والسحب وإتمام البيع.
+        </p>
 
         {/* Cards Container */}
         <div className="mt-20 grid w-full grid-cols-1 items-center gap-12 md:grid-cols-3 md:gap-6">

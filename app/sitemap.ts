@@ -83,5 +83,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly",
       priority: 0.75,
     },
+    {
+      url: `${baseUrl}/blog/tashleeh-jeddah-makkah-taif`,
+      lastModified: new Date("2026-12-15"),
+      changeFrequency: "monthly",
+      priority: 0.75,
+    },
   ];
 }

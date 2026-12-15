@@ -27,9 +27,9 @@ const WHATSAPP_LINK = appendWhatsAppSourceMarker(
 
 export const metadata: Metadata = {
   title:
-    "تخليص وبيع سيارتك العطلانة من أمام المنزل عبر الواتساب بجدة ومكة والطائف | 0562117196",
+    "إسقاط سيارتك فوريًا من أمام المنزل — نخلص الإجراءات وانت في بيتك | 0562117196",
   description:
-    "تعطلت سيارتك أمام البيت أو الورشة؟ تقييم فوري عبر الواتساب وتخليص وشراء نقدي مع سطحة مجانية وإسقاط لوحات نظامي عبر أبشر في جدة ومكة والطائف. اتصل: 0562117196",
+    "إسقاط فوري لسيارتك من أمام المنزل في جدة ومكة والطائف: نشتريها كاش بأعلى سعر، سطحة مجانية من باب بيتك، وإنهاء إجراءات الإسقاط عبر أبشر وانت في مكانك. اتصل أو واتساب 0562117196",
   keywords: [
     "تخليص سيارات تشليح من امام المنزل",
     "تقييم سيارة مصدومة عبر الواتساب",
@@ -42,9 +42,9 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title:
-      "تخليص وبيع سيارتك العطلانة من أمام المنزل عبر الواتساب في جدة ومكة والطائف",
+      "إسقاط سيارتك فوريًا من أمام المنزل — نخلص الإجراءات وانت في بيتك | 0562117196",
     description:
-      "خطوات بيع السيارة المتعطلة أو المصدومة من موقعك دون الذهاب إلى التشاليح، مع دفع كاش فوري وسطحة مجانية.",
+      "إسقاط فوري لسيارتك من أمام المنزل في جدة ومكة والطائف: نشتريها كاش بأعلى سعر، سطحة مجانية من باب بيتك، وإنهاء إجراءات الإسقاط عبر أبشر وانت في مكانك. اتصل أو واتساب 0562117196",
     url: "https://ba3hacash.com/blog/sell-broken-car-from-home",
     siteName: "بيعها كاش لشراء السيارات المصدومة والتشليح",
     locale: "ar_SA",
@@ -55,35 +55,64 @@ export const metadata: Metadata = {
 const HOME_STEPS = [
   {
     step: "01",
-    title: "أرسل 4 صور للسيارة عبر واتساب",
-    desc: "صوّر السيارة من الأمام والخلف والجانبين ومكان العطل أو الصدمة وأرسلها على 0562117196 مع ذكر الموديل.",
+    title: "أرسل صور السيارة ومعلوماتها",
+    desc: "صوّر السيارة من الجهات المتاحة ومكان الضرر، وأرسل الصور مع النوع والموديل والمدينة على واتساب 0562117196.",
     icon: Camera,
   },
   {
     step: "02",
-    title: "استلم التقييم الفوري خلال دقائق",
-    desc: "يراجع فريقنا المختص الصور وحالة المكينة والقير ويقدم لك أعلى تسعيرة عادلة بدون أي التزام.",
+    title: "استلم التقييم والسعر المقترح",
+    desc: "نراجع الصور وحالة المحرك والقير ونتواصل معك بالسعر المقترح. يتحدد السعر النهائي بعد المعاينة والاتفاق.",
     icon: Banknote,
   },
   {
     step: "03",
-    title: "وصول المندوب والسطحة إلى باب منزلك",
-    desc: "بمجرد موافقتك، تتحرك السطحة المجانية لموقعك في جدة أو مكة أو الطائف لمعاينة المركبة واستلامها.",
+    title: "اتفق على موعد السحب من البيت",
+    desc: "بعد موافقتك على السعر، ننسق موعدًا وموقعًا مناسبين لوصول السطحة المجانية أمام منزلك.",
     icon: MapPin,
   },
   {
     step: "04",
-    title: "استلام الكاش وإسقاط اللوحات عبر أبشر",
-    desc: "تستلم المبلغ كاش فوري أو تحويل بنكي مباشر ويتم إنهاء إجراءات الإسقاط النظامي عبر أبشر (سواء الاستمارة سارية أو منتهية).",
+    title: "نسحب السيارة وتستلم المبلغ",
+    desc: "تصل السطحة إلى موقعك في جدة أو مكة أو الطائف، وبعد إتمام البيع تستلم المبلغ كاش بحسب الاتفاق.",
     icon: Truck,
+  },
+  {
+    step: "05",
+    title: "نُنهي إجراءات الإسقاط عبر أبشر",
+    desc: "نتابع إجراء إسقاط السيارة ولوحاتها بحسب متطلبات المعاملة، ولا تحتاج إلى الذهاب لأي مكان لإتمام التنسيق معنا.",
+    icon: CheckCircle2,
   },
 ];
 
 const WHATSAPP_CHECKLIST = [
-  "اسم الشركة المصنّعة والموديل وسنة الصنع (مثلاً: كامري 2018 أو إلنترا 2020).",
-  "وصف مختصر للعطل (تخبيط مكينة، عطل قير، صدمة أمامية أو خلفية).",
-  "تحديد الحي والمدينة (جدة، مكة المكرمة، أو الطائف) لإرسال أقرب سطحة مجانية.",
-  "توضيح حالة الاستمارة (سارية أو منتهية) لتسريع إجراء المبايعة أو الإسقاط عبر أبشر.",
+  "نوع السيارة وموديلها وسنة الصنع إن توفرت.",
+  "صور واضحة من الخارج ومكان العطل أو الصدمة.",
+  "المدينة وموقع السيارة، وهل يمكن تحريكها أم لا.",
+  "حالة الاستمارة وأي معلومة تساعد على فهم وضع المركبة.",
+];
+
+const FAQS = [
+  {
+    question: "هل لازم أكون موجود وقت السحب؟",
+    answer:
+      "ننسق معك مسبقًا على موعد ومكان الاستلام، ونوضح من يلزم حضوره لإكمال البيع والإجراءات بحسب وضع السيارة. إذا تعذر حضورك، أخبرنا قبل الموعد لنتفق على الترتيب المناسب.",
+  },
+  {
+    question: "سيارتي واقفة وما تقدر تتحرك، هل تسحبونها؟",
+    answer:
+      "نعم، نشتري السيارات المتعطلة والمصدومة التي لا تتحرك، ونرتب سطحة مجانية من أمام المنزل بعد الاتفاق على السعر وموعد الاستلام.",
+  },
+  {
+    question: "هل أقدر أبيع السيارة إذا الاستمارة منتهية؟",
+    answer:
+      "أرسل لنا بيانات السيارة وحالة الاستمارة، ونوضح لك المتطلبات والخطوات النظامية المناسبة ونساعد في متابعة الإسقاط عبر أبشر عند الحاجة.",
+  },
+  {
+    question: "هل لازم أروح لمقر أو جهة لإسقاط اللوحات؟",
+    answer:
+      "نتولى التنسيق لإكمال إجراءات الإسقاط عبر أبشر بحسب المتطلبات، وتتم خطوات البيع والسحب من موقعك دون أن تحتاج إلى الذهاب لأي مكان للتواصل معنا.",
+  },
 ];
 
 export default function SellBrokenCarFromHomeArticle() {
@@ -94,11 +123,10 @@ export default function SellBrokenCarFromHomeArticle() {
         "@type": "Article",
         "@id": "https://ba3hacash.com/blog/sell-broken-car-from-home#article",
         headline:
-          "تخليص وبيع سيارتك العطلانة من أمام المنزل عبر الواتساب في جدة ومكة والطائف",
-        description:
-          "شرح عملي لخطوات تقييم وبيع السيارة العطلانة أو المصدومة من أمام المنزل عبر الواتساب مع سطحة مجانية ودفع نقدي فوري.",
+          "إسقاط سيارتك فوريًا من أمام المنزل — نخلص الإجراءات وانت في بيتك",
         datePublished: "2026-11-19T10:00:00+03:00",
-        dateModified: "2026-11-19T10:00:00+03:00",
+        dateModified: "2026-12-15T10:00:00+03:00",
+        description: metadata.description,
         author: {
           "@type": "Organization",
           name: "بيعها كاش لشراء السيارات المصدومة والتشليح",
@@ -109,6 +137,17 @@ export default function SellBrokenCarFromHomeArticle() {
         },
         mainEntityOfPage:
           "https://ba3hacash.com/blog/sell-broken-car-from-home",
+      },
+      {
+        "@type": "FAQPage",
+        mainEntity: FAQS.map(({ question, answer }) => ({
+          "@type": "Question",
+          name: question,
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: answer,
+          },
+        })),
       },
       {
         "@type": "BreadcrumbList",
@@ -128,7 +167,7 @@ export default function SellBrokenCarFromHomeArticle() {
           {
             "@type": "ListItem",
             position: 3,
-            name: "تخليص وبيع سيارتك العطلانة من أمام المنزل",
+            name: "إسقاط سيارتك فوريًا من أمام المنزل",
             item: "https://ba3hacash.com/blog/sell-broken-car-from-home",
           },
         ],
@@ -165,7 +204,7 @@ export default function SellBrokenCarFromHomeArticle() {
           </Link>
           <span>/</span>
           <span className="text-[#0284C7] font-bold">
-            بيع السيارة العطلانة من أمام المنزل عبر الواتساب
+            إسقاط سيارتك فوريًا من أمام المنزل
           </span>
         </nav>
       </div>
@@ -176,7 +215,7 @@ export default function SellBrokenCarFromHomeArticle() {
           <div className="flex flex-wrap items-center gap-3 text-xs sm:text-sm font-bold text-[#0284C7] mb-5">
             <span className="inline-flex items-center gap-2 rounded-full bg-sky-50 border border-sky-200 px-4 py-1.5">
               <BookOpen className="w-4 h-4" />
-              <span>دليل التخليص الفوري من موقعك</span>
+              <span>دليل إسقاط السيارة من أمام المنزل</span>
             </span>
             <span className="inline-flex items-center gap-1.5 text-slate-500 font-medium">
               <Calendar className="w-4 h-4" />
@@ -184,57 +223,84 @@ export default function SellBrokenCarFromHomeArticle() {
             </span>
             <span className="inline-flex items-center gap-1.5 text-slate-500 font-medium">
               <Clock className="w-4 h-4" />
-              <span>وقت القراءة: 3 دقائق</span>
+              <span>وقت القراءة: 5 دقائق</span>
             </span>
           </div>
 
           <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold leading-[1.25] text-slate-900 max-w-4xl">
-            تخليص وبيع سيارتك العطلانة من أمام المنزل{" "}
-            <span className="text-[#0284C7]">
-              عبر الواتساب في جدة ومكة والطائف
-            </span>
+            إسقاط سيارتك فوريًا من أمام المنزل — نخلص الإجراءات وانت في بيتك
           </h1>
 
-          <p className="mt-5 text-base sm:text-lg leading-relaxed text-slate-600 max-w-4xl">
-            إذا تعطلت سيارتك أمام المنزل أو داخل الورشة بسبب تخبيط المكينة أو
-            تلف القير أو حادث مروري، فلست مضطراً لدفع أجرة سطحة والتنقل بين
-            التشاليح. مع <strong>بيعها كاش</strong> يمكنك الحصول على تقييم فوري
-            عبر الواتساب وإنهاء البيع و
-            <Link
-              href="/isqat-lohat"
-              className="text-[#0284C7] underline font-semibold"
-            >
-              إسقاط اللوحات عبر أبشر
-            </Link>{" "}
-            وأنت في موقعك في{" "}
-            <Link
-              href="/jeddah"
-              className="text-[#0284C7] underline font-semibold"
-            >
-              جدة
-            </Link>{" "}
-            أو{" "}
-            <Link
-              href="/makkah"
-              className="text-[#0284C7] underline font-semibold"
-            >
-              مكة المكرمة
-            </Link>{" "}
-            أو{" "}
-            <Link
-              href="/taif"
-              className="text-[#0284C7] underline font-semibold"
-            >
-              الطائف
-            </Link>
-            .
-          </p>
+          <div className="mt-5 space-y-4 text-base sm:text-lg leading-relaxed text-slate-600 max-w-4xl">
+            <p>
+              سيارتك واقفة قدام البيت من فترة، استمارتها منتهية، أو ما تقدر
+              تتحرك بسبب عطل أو حادث؟ نشتري السيارات المتعطلة والمصدومة من
+              أصحابها، وننسق تقييمها وسحبها من أمام المنزل. ما تحتاج تنقلها
+              بنفسك أو تروح لمقرنا؛ أرسل صورها ومعلوماتها على واتساب، ونتفق
+              معك على السعر والموعد قبل إرسال السطحة.
+            </p>
+            <p>
+              بعد موافقتك، نرتب سطحة مجانية من باب بيتك، ونكمل إجراءات البيع
+              والإسقاط النظامي عبر أبشر بحسب حالة السيارة. تستلم المبلغ كاش
+              وفق الاتفاق، وتتابع معنا من مكانك في جدة أو مكة أو الطائف.
+              اقرأ عن{" "}
+              <Link
+                href="/isqat-lohat"
+                className="text-[#0284C7] underline font-semibold"
+              >
+                إسقاط لوحات السيارات عبر أبشر
+              </Link>{" "}
+              لمعرفة تفاصيل الإجراء والمتطلبات.
+            </p>
+            <p>
+              نشتري السيارة المصدومة أو المتعطلة، والسيارة القديمة أو التي
+              ترغب ببيعها للتشليح. نراجع حالة المركبة وما يظهر في صورها، ثم
+              نوضح لك السعر المقترح قبل تحديد موعد السحب. لا ترسل السيارة
+              قبل الاتفاق؛ خذ وقتك في مراجعة العرض والاستفسار عن خطوات نقل
+              الملكية وإسقاط اللوحات.
+            </p>
+          </div>
 
-          {/* 4-Step Timeline */}
+          <section className="mt-10 rounded-3xl border border-slate-200 bg-slate-50 p-6 sm:p-8">
+            <h2 className="text-2xl font-extrabold text-slate-900 mb-4">
+              خدمة من أمام المنزل في جدة ومكة والطائف
+            </h2>
+            <div className="space-y-4 text-sm sm:text-base leading-relaxed text-slate-700">
+              <p>
+                <strong>جدة:</strong> ننسق استلام السيارة من موقعك في جدة،
+                سواء كانت متوقفة أمام المنزل أو في موقف قريب، ونحدد موعد
+                السطحة بعد الاتفاق على السعر.
+              </p>
+              <p>
+                <strong>مكة:</strong> نرتب السحب من موقع السيارة داخل مكة،
+                بما في ذلك الحالات التي لا يمكن قيادتها. أرسل موقعك وصور
+                المركبة لنراجع إمكانية الوصول ونرتب الوقت المناسب.
+              </p>
+              <p>
+                <strong>الطائف:</strong> نغطي الطائف وننسق معك مباشرة على
+                موقع الاستلام وموعده. قد يختلف وقت الوصول بحسب الموقع
+                وتوفر السطحة، لذلك نؤكد الموعد معك قبل التحرك.
+              </p>
+              <p>
+                في المدن الثلاث، اذكر لنا إذا كانت السيارة داخل كراج أو في
+                مكان يصعب الوصول إليه، حتى نعرف التفاصيل اللازمة قبل إرسال
+                السطحة. لا يلزم أن تقود السيارة أو تنقلها إلى مكان آخر.
+              </p>
+            </div>
+          </section>
+
+          {/* At-home sale steps */}
           <section className="mt-10 pt-8 border-t border-slate-100">
             <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 mb-6">
-              4 خطوات سريعة لبيع سيارتك من أمام المنزل في نفس اليوم
+              خطوات البيع والإسقاط من البيت
             </h2>
+            <p className="mb-6 max-w-4xl text-sm sm:text-base leading-relaxed text-slate-600">
+              العملية تبدأ برسالة وصور، وبعدها نوضح التقييم ونرتب التفاصيل
+              معك. السحب يتم بعد موافقتك على السعر والموعد، والدفع كاش عند
+              إتمام البيع وفق ما اتفقتما عليه. إذا كانت الاستمارة منتهية أو
+              تحتاج السيارة إلى إسقاط، نوضح لك ما يلزم وننسق الإجراء عبر
+              أبشر بحسب المتطلبات النظامية.
+            </p>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
               {HOME_STEPS.map((item) => {
                 const Icon = item.icon;
@@ -266,7 +332,7 @@ export default function SellBrokenCarFromHomeArticle() {
           {/* WhatsApp Checklist */}
           <section className="mt-12 rounded-3xl border border-sky-200 bg-sky-50/60 p-6 sm:p-8">
             <h2 className="text-xl sm:text-2xl font-extrabold text-slate-900 mb-5">
-              ماذا ترسل في رسالة الواتساب لتحصل على أدق وأعلى سعر؟
+              معلومات تساعدنا على تقييم السيارة
             </h2>
             <ul className="space-y-3.5">
               {WHATSAPP_CHECKLIST.map((point) => (
@@ -281,15 +347,34 @@ export default function SellBrokenCarFromHomeArticle() {
             </ul>
           </section>
 
+          <section className="mt-12">
+            <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 mb-6">
+              أسئلة شائعة عن إسقاط السيارة من أمام المنزل
+            </h2>
+            <div className="space-y-4">
+              {FAQS.map(({ question, answer }) => (
+                <div
+                  key={question}
+                  className="rounded-2xl border border-slate-200 bg-white p-5 sm:p-6"
+                >
+                  <h3 className="font-bold text-slate-900">{question}</h3>
+                  <p className="mt-2 text-sm sm:text-base leading-relaxed text-slate-600">
+                    {answer}
+                  </p>
+                </div>
+              ))}
+            </div>
+          </section>
+
           {/* Direct CTA */}
           <div className="mt-10 rounded-3xl bg-slate-900 p-6 sm:p-10 text-white flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6">
             <div className="max-w-2xl">
               <h2 className="text-xl text-[#E8F2FE] sm:text-2xl font-extrabold   ">
-                أرسل صور سيارتك الآن واستلم تسعيرتك خلال دقائق
+                إسقاط سيارتك من أمام المنزل يبدأ برسالة
               </h2>
               <p className="mt-2 text-sm sm:text-base text-slate-300 leading-relaxed">
-                نخدم جميع أحياء جدة ومكة والطائف على مدار الساعة — سطحة مجانية
-                ودفع كاش فوري عند الاستلام.
+                أرسل صور السيارة وموقعها على واتساب 0562117196، ونسق معنا
+                التقييم والسحب المجاني وإجراءات أبشر وأنت في بيتك.
               </p>
             </div>
             <div className="flex flex-col sm:flex-row w-full lg:w-auto gap-3 shrink-0">
@@ -325,16 +410,16 @@ export default function SellBrokenCarFromHomeArticle() {
                 الماركات التي نشتريها
               </Link>
               <Link
-                href="/blog"
+                href="/blog/tashleeh-jeddah-makkah-taif"
                 className="rounded-full border border-slate-300 bg-white px-5 py-2.5 text-sm font-semibold text-slate-700 hover:border-sky-500 transition-all"
               >
-                الدليل الشامل لبيع السيارات المصدومة
+                شراء سيارات تشليح في جدة ومكة والطائف
               </Link>
               <Link
                 href="/isqat-lohat"
                 className="rounded-full bg-sky-50 border border-sky-200 px-5 py-2.5 text-sm font-bold text-[#0284C7] hover:bg-sky-100 transition-all"
               >
-                إسقاط اللوحات عبر أبشر
+                إسقاط لوحات السيارات عبر أبشر
               </Link>
             </div>
           </div>
