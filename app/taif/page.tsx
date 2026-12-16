@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     "ارقام تشليح الطائف",
     "نشتري سيارات مصدومة الطائف",
     "شراء سيارات تشليح الحوية",
-    "اسقاط مركبات فوري بالطائف",
+    "شراء سيارات مع إسقاط فوري بالطائف",
     "اسقاط لوحات سيارات الطائف",
     "بيعها كاش الطائف",
   ],
@@ -200,7 +200,7 @@ export default function TaifLandingPage() {
 
             <p className="mt-5 text-base sm:text-lg leading-relaxed text-slate-600 max-w-3xl">
               هل تبحث عن <strong>بيع سيارة مصدومة أو متعطلة في الطائف</strong>{" "}
-              أو خدمة <strong>إسقاط مركبات فوري بالطائف عبر أبشر</strong>؟ في{" "}
+              أو خدمة <strong>شراء سيارات مع إسقاط فوري بالطائف عبر أبشر</strong>؟ في{" "}
               <strong>بيعها كاش</strong> نشتري كافة أنواع السيارات المصدومة
               وسيارات التشليح والسكراب في{" "}
               <strong>الطائف والحوية وشهار والقيم</strong> بأعلى تثمين نقدي فوري
@@ -220,7 +220,7 @@ export default function TaifLandingPage() {
                 href="/isqat-lohat"
                 className="text-[#0284C7] underline font-semibold"
               >
-                اسقاط مركبات فوري بالطائف
+                شراء سيارات مع إسقاط فوري بالطائف
               </Link>
               .
             </p>

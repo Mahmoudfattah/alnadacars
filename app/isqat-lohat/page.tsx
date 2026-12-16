@@ -422,10 +422,12 @@ const WHATSAPP_LINK = appendWhatsAppSourceMarker(
 );
 
 export const metadata: Metadata = {
-  title:
-    "إسقاط لوحات السيارات التالفة عبر أبشر — جدة ومكة والطائف | 0562117196",
+  title: {
+    absolute:
+      "شراء سيارات مع إسقاط اللوحات عبر أبشر — أعلى سعر كاش وسحب مجاني | 0562117196 | بيعها كاش",
+  },
   description:
-    "نشتري سيارتك التالفة ونتولى إسقاط لوحاتها نظاميًا عبر أبشر في جدة ومكة والطائف — إخلاء مسؤولية رسمي وسحب من موقعك. واتساب: 0562117196",
+    "نشتري سيارتك المصدومة أو التالفة بأعلى سعر كاش في جدة ومكة والطائف، ونخلص إسقاط لوحاتها عبر أبشر عند البيع، مع سحب مجاني من موقعك. اتصل أو واتساب 0562117196.",
   keywords: [
     "شروط اسقاط اللوحات ابشر",
     "إجراءات إسقاط المركبات التالفة",
@@ -440,9 +442,9 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title:
-      "إسقاط لوحات السيارات التالفة عبر أبشر — جدة ومكة والطائف | 0562117196",
+      "شراء سيارات مع إسقاط اللوحات عبر أبشر — أعلى سعر كاش وسحب مجاني | 0562117196 | بيعها كاش",
     description:
-      "نشتري سيارتك التالفة ونتولى إسقاط لوحاتها نظاميًا عبر أبشر في جدة ومكة والطائف — إخلاء مسؤولية رسمي وسحب من موقعك. واتساب: 0562117196",
+      "نشتري سيارتك المصدومة أو التالفة بأعلى سعر كاش في جدة ومكة والطائف، ونخلص إسقاط لوحاتها عبر أبشر عند البيع، مع سحب مجاني من موقعك. اتصل أو واتساب 0562117196.",
     url: "https://ba3hacash.com/isqat-lohat",
     siteName: "بيعها كاش لشراء السيارات المصدومة والتشليح",
     locale: "ar_SA",
@@ -563,7 +565,7 @@ export default function Ba3haCashIsqatPage() {
           {
             "@type": "ListItem",
             position: 2,
-            name: "الدليل النظامي لإسقاط اللوحات عبر أبشر",
+            name: "شراء سيارات مع إسقاط اللوحات عبر أبشر",
             item: "https://ba3hacash.com/isqat-lohat",
           },
         ],
@@ -597,7 +599,7 @@ export default function Ba3haCashIsqatPage() {
             </Link>
             <span>/</span>
             <span className="text-[#0284C7] font-bold">
-              الدليل النظامي لإسقاط اللوحات عبر أبشر
+              شراء سيارات مع إسقاط اللوحات عبر أبشر
             </span>
           </nav>
         </div>
@@ -610,22 +612,20 @@ export default function Ba3haCashIsqatPage() {
               <div>
                 <div className="inline-flex items-center gap-2 rounded-full bg-sky-50 border border-sky-200 px-4 py-1.5 text-xs sm:text-sm font-bold text-[#0284C7] mb-5">
                   <FileCheck2 className="w-4 h-4" />
-                  <span>إجراءات رسمية معتمدة 100% وفق ضوابط منصة أبشر</span>
+                  <span>شراء سيارتك مع إنهاء إجراءات الإسقاط وفق ضوابط أبشر</span>
                 </div>
 
                 <h1 className="text-2xl sm:text-4xl font-extrabold leading-[1.3] text-slate-900">
-                  الدليل النظامي لإسقاط لوحات المركبات التالفة{" "}
-                  <span className="text-[#0284C7]">
-                    عبر منصة أبشر عند بيعها تشليح
-                  </span>
+                  نشتري سيارتك ونخلص إسقاط لوحاتها عبر أبشر
                 </h1>
 
                 <p className="mt-4 text-base leading-relaxed text-slate-600">
                   عند تعرض المركبة لحادث جسيم أو تلف يجعل إصلاحها غير مجدٍ
-                  اقتصادياً، يحتاج المالك إلى جهة موثوقة تشتري المركبة وتُنهي{" "}
-                  <strong>إجراءات إسقاط اللوحات رسمياً عبر منصة أبشر</strong>{" "}
-                  لإخلاء مسؤوليته النظامية والمرورية في{" "}
-                  <strong>جدة ومكة المكرمة والطائف</strong>.
+                  اقتصادياً، نشتري المركبة من مالكها ونُنهي إجراءات إسقاط
+                  لوحاتها رسمياً عبر منصة أبشر لإخلاء مسؤوليته النظامية والمرورية
+                  في <strong>جدة ومكة المكرمة والطائف</strong>. «ملحوظة: لا نقدم
+                  خدمة إسقاط منفصلة — الإسقاط يتم عند شراء السيارة منك، فتخرج من
+                  عندنا بالكاش ولوحاتك مسقطة نظاميًا.»
                 </p>
               </div>
 
@@ -637,7 +637,7 @@ export default function Ba3haCashIsqatPage() {
                   className="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 rounded-full bg-[#16a34a] hover:bg-[#15803d] px-7 py-3.5 text-sm sm:text-base font-bold text-white shadow-md transition-all"
                 >
                   <MessageCircle className="w-5 h-5" />
-                  <span>استفسر عن إجراءات الإسقاط واتساب</span>
+                  <span>اطلب شراء سيارتك مع الإسقاط واتساب</span>
                 </a>
 
                 <a
@@ -658,7 +658,7 @@ export default function Ba3haCashIsqatPage() {
                   <span>الضوابط والمتطلبات النظامية</span>
                 </div>
                 <h2 className="text-xl sm:text-2xl font-extrabold text-white mb-4">
-                  الشروط الرسمية لإتمام إسقاط المركبة في أبشر
+                  الشروط الرسمية لشراء المركبة وإسقاطها في أبشر
                 </h2>
                 <ul className="space-y-3.5">
                   {OFFICIAL_REQUIREMENTS.map((req, i) => (
@@ -692,7 +692,7 @@ export default function Ba3haCashIsqatPage() {
                 خطوات متسلسلة وواضحة
               </span>
               <h2 className="mt-1 text-2xl sm:text-3xl font-extrabold text-slate-900">
-                مراحل شراء المركبة التالفة وإسقاط لوحاتها (4 مراحل)
+                مراحل شراء المركبة وإسقاط لوحاتها (4 مراحل)
               </h2>
             </div>
 
@@ -724,10 +724,10 @@ export default function Ba3haCashIsqatPage() {
           <div className="rounded-3xl bg-white border border-slate-200/80 p-6 sm:p-10 shadow-sm overflow-hidden">
             <div className="flex items-center gap-2 text-[#0284C7] text-xs font-bold mb-2">
               <Scale className="w-4 h-4" />
-              <span>لماذا يهمك الإسقاط الفوري؟</span>
+              <span>لماذا يهمك شراء السيارة مع الإسقاط؟</span>
             </div>
             <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 mb-6">
-              مقارنة بين البيع مع الإسقاط النظامي وترك المركبة التالفة دون إجراء
+              مقارنة بين شراء سيارتك مع إسقاط لوحاتها وتركها دون إجراء
             </h2>
 
             <div className="overflow-x-auto">
@@ -769,7 +769,7 @@ export default function Ba3haCashIsqatPage() {
               <span>استفسارات نظامية متكررة</span>
             </div>
             <h2 className="text-2xl font-extrabold text-slate-900 mb-6">
-              أسئلة شائعة حول ضوابط إسقاط اللوحات
+              أسئلة شائعة حول شراء السيارة مع إسقاط اللوحات
             </h2>
 
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6">

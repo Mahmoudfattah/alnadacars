@@ -201,7 +201,7 @@ export default function ServicesGrid() {
             href="/isqat-lohat"
             className="text-blue-700 underline font-semibold"
           >
-            إسقاط لوحات السيارات عبر أبشر
+            شراء سيارات مع إسقاط اللوحات عبر أبشر
           </Link>
           .
         </p>

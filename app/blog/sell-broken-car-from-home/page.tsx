@@ -27,7 +27,7 @@ const WHATSAPP_LINK = appendWhatsAppSourceMarker(
 
 export const metadata: Metadata = {
   title:
-    "إسقاط سيارتك فوريًا من أمام المنزل — نخلص الإجراءات وانت في بيتك | 0562117196",
+    "بيع سيارتك من أمام المنزل مع إسقاط فوري — نشتري ونخلص الإجراءات وانت في بيتك | 0562117196",
   description:
     "إسقاط فوري لسيارتك من أمام المنزل في جدة ومكة والطائف: نشتريها كاش بأعلى سعر، سطحة مجانية من باب بيتك، وإنهاء إجراءات الإسقاط عبر أبشر وانت في مكانك. اتصل أو واتساب 0562117196",
   keywords: [
@@ -42,7 +42,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title:
-      "إسقاط سيارتك فوريًا من أمام المنزل — نخلص الإجراءات وانت في بيتك | 0562117196",
+      "بيع سيارتك من أمام المنزل مع إسقاط فوري — نشتري ونخلص الإجراءات وانت في بيتك | 0562117196 | بيعها كاش",
     description:
       "إسقاط فوري لسيارتك من أمام المنزل في جدة ومكة والطائف: نشتريها كاش بأعلى سعر، سطحة مجانية من باب بيتك، وإنهاء إجراءات الإسقاط عبر أبشر وانت في مكانك. اتصل أو واتساب 0562117196",
     url: "https://ba3hacash.com/blog/sell-broken-car-from-home",
@@ -123,7 +123,7 @@ export default function SellBrokenCarFromHomeArticle() {
         "@type": "Article",
         "@id": "https://ba3hacash.com/blog/sell-broken-car-from-home#article",
         headline:
-          "إسقاط سيارتك فوريًا من أمام المنزل — نخلص الإجراءات وانت في بيتك",
+          "بيع سيارتك من أمام المنزل مع إسقاط فوري — نشتري ونخلص الإجراءات وانت في بيتك",
         datePublished: "2026-11-19T10:00:00+03:00",
         dateModified: "2026-12-15T10:00:00+03:00",
         description: metadata.description,
@@ -167,7 +167,7 @@ export default function SellBrokenCarFromHomeArticle() {
           {
             "@type": "ListItem",
             position: 3,
-            name: "إسقاط سيارتك فوريًا من أمام المنزل",
+            name: "بيع سيارتك من أمام المنزل مع إسقاط فوري",
             item: "https://ba3hacash.com/blog/sell-broken-car-from-home",
           },
         ],
@@ -204,7 +204,7 @@ export default function SellBrokenCarFromHomeArticle() {
           </Link>
           <span>/</span>
           <span className="text-[#0284C7] font-bold">
-            إسقاط سيارتك فوريًا من أمام المنزل
+            بيع سيارتك من أمام المنزل مع إسقاط فوري
           </span>
         </nav>
       </div>
@@ -215,7 +215,7 @@ export default function SellBrokenCarFromHomeArticle() {
           <div className="flex flex-wrap items-center gap-3 text-xs sm:text-sm font-bold text-[#0284C7] mb-5">
             <span className="inline-flex items-center gap-2 rounded-full bg-sky-50 border border-sky-200 px-4 py-1.5">
               <BookOpen className="w-4 h-4" />
-              <span>دليل إسقاط السيارة من أمام المنزل</span>
+              <span>دليل شراء سيارتك مع إسقاطها من أمام المنزل</span>
             </span>
             <span className="inline-flex items-center gap-1.5 text-slate-500 font-medium">
               <Calendar className="w-4 h-4" />
@@ -228,7 +228,7 @@ export default function SellBrokenCarFromHomeArticle() {
           </div>
 
           <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold leading-[1.25] text-slate-900 max-w-4xl">
-            إسقاط سيارتك فوريًا من أمام المنزل — نخلص الإجراءات وانت في بيتك
+            بيع سيارتك من أمام المنزل مع إسقاط فوري — نشتري ونخلص الإجراءات وانت في بيتك
           </h1>
 
           <div className="mt-5 space-y-4 text-base sm:text-lg leading-relaxed text-slate-600 max-w-4xl">
@@ -238,6 +238,8 @@ export default function SellBrokenCarFromHomeArticle() {
               أصحابها، وننسق تقييمها وسحبها من أمام المنزل. ما تحتاج تنقلها
               بنفسك أو تروح لمقرنا؛ أرسل صورها ومعلوماتها على واتساب، ونتفق
               معك على السعر والموعد قبل إرسال السطحة.
+              «ملحوظة: لا نقدم خدمة إسقاط منفصلة — الإسقاط يتم عند شراء السيارة
+              منك، فتخرج من عندنا بالكاش ولوحاتك مسقطة نظاميًا.»
             </p>
             <p>
               بعد موافقتك، نرتب سطحة مجانية من باب بيتك، ونكمل إجراءات البيع
@@ -248,7 +250,7 @@ export default function SellBrokenCarFromHomeArticle() {
                 href="/isqat-lohat"
                 className="text-[#0284C7] underline font-semibold"
               >
-                إسقاط لوحات السيارات عبر أبشر
+                شراء سيارات مع إسقاط اللوحات عبر أبشر
               </Link>{" "}
               لمعرفة تفاصيل الإجراء والمتطلبات.
             </p>
@@ -349,7 +351,7 @@ export default function SellBrokenCarFromHomeArticle() {
 
           <section className="mt-12">
             <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 mb-6">
-              أسئلة شائعة عن إسقاط السيارة من أمام المنزل
+              أسئلة شائعة عن شراء السيارة وإسقاطها من أمام المنزل
             </h2>
             <div className="space-y-4">
               {FAQS.map(({ question, answer }) => (
@@ -419,7 +421,7 @@ export default function SellBrokenCarFromHomeArticle() {
                 href="/isqat-lohat"
                 className="rounded-full bg-sky-50 border border-sky-200 px-5 py-2.5 text-sm font-bold text-[#0284C7] hover:bg-sky-100 transition-all"
               >
-                إسقاط لوحات السيارات عبر أبشر
+                شراء سيارات مع إسقاط اللوحات عبر أبشر
               </Link>
             </div>
           </div>
