@@ -9,7 +9,7 @@ import WhatsAppLink from "./WhatsAppLink";
 const NAV_LINKS = [
   { label: "من نحن", href: "/#about" },
   { label: "كيف تعمل الخدمة", href: "/#how-it-works" },
-  { label: "إسقاط اللوحات", href: "/isqat-lohat" },
+  { label: "شراء مع إسقاط", href: "/isqat-lohat" },
   { label: "المدونة", href: "/blog" },
   { label: "الأسئلة الشائعة", href: "/#faq" },
 ];
