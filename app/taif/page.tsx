@@ -405,7 +405,7 @@ export default function TaifLandingPage() {
                   href="/blog/sell-damaged-car-taif"
                   className="text-[#0284C7] hover:underline"
                 >
-                  دليل بيع سيارتك المصدومة في الطائف بالتفصيل
+                  بيع سيارتك المصدومة في الطائف
                 </Link>
                 <span>•</span>
                 <Link
