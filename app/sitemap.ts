@@ -89,5 +89,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly",
       priority: 0.75,
     },
+    {
+      url: `${baseUrl}/blog/buy-damaged-cars`,
+      lastModified: new Date("2026-12-23"),
+      changeFrequency: "monthly",
+      priority: 0.75,
+    },
   ];
 }

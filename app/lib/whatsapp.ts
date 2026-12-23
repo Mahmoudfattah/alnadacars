@@ -14,6 +14,7 @@ const PAGE_LABELS: Record<string, string> = {
   "/blog/sell-damaged-car-taif": "دليل سيارات الطائف",
   "/blog/sell-damaged-car-makkah": "دليل سيارات مكة",
   "/blog/scrap-car-brands-value": "دليل ماركات السكراب",
+  "/blog/buy-damaged-cars": "دليل شراء السيارات المصدومة",
 };
 
 function getPageLabel(pathname: string, pageTitle = "") {

@@ -223,6 +223,13 @@ export default function JeddahLandingPage() {
                 إسقاط اللوحات الفوري عبر أبشر
               </Link>{" "}
               (سواء كانت الاستمارة سارية أو منتهية).
+              <Link
+                href="/blog/buy-damaged-cars"
+                className="text-[#0284C7] underline font-semibold"
+              >
+                {" "}شراء سيارات مصدومة
+              </Link>{" "}
+              في جدة وخطوات التقييم والسحب والدفع.
             </p>
 
             {/* CTA Buttons */}

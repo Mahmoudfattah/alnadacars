@@ -215,6 +215,16 @@ export default function ServicesGrid() {
           </Link>{" "}
           لمعرفة خطوات التقييم والسحب وإتمام البيع.
         </p>
+        <p className="max-w-[560px] text-sm leading-[1.8] text-[var(--color-ink-soft)]">
+          للمزيد، اقرأ{" "}
+          <Link
+            href="/blog/buy-damaged-cars"
+            className="text-blue-700 underline font-semibold"
+          >
+            شراء سيارات مصدومة
+          </Link>{" "}
+          وشروط التقييم والسحب والدفع.
+        </p>
 
         {/* Cards Container */}
         <div className="mt-20 grid w-full grid-cols-1 items-center gap-12 md:grid-cols-3 md:gap-6">
