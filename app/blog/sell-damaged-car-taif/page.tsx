@@ -185,6 +185,14 @@ export default function SellDamagedCarTaifArticle() {
                 بيع سيارتك المصدومة في الطائف
               </Link>{" "}
               وكيف تجهز المعلومات اللازمة قبل الاتفاق.
+              للتشليح والسكراب، اطّلع على{" "}
+              <Link
+                href="/blog/tashleeh-taif"
+                className="text-[#0284C7] underline font-semibold"
+              >
+                شراء سيارات تشليح في الطائف
+              </Link>
+              .
             </p>
             <p>
               لا تحتاج إلى إصلاح السيارة أو نقلها بنفسك إلى عدة معارض كي تعرف

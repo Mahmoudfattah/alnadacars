@@ -226,6 +226,13 @@ export default function TaifLandingPage() {
               >
                 شراء سيارات مع إسقاط فوري بالطائف
               </Link>
+              {" "}وتعرّف على{" "}
+              <Link
+                href="/blog/tashleeh-taif"
+                className="text-[#0284C7] underline font-semibold"
+              >
+                شراء سيارات تشليح في الطائف
+              </Link>
               .
             </p>
 
