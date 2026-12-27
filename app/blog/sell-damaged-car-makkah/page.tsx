@@ -185,6 +185,14 @@ export default function SellDamagedCarMakkahArticle() {
                 بيع سيارتك المصدومة في مكة
               </Link>{" "}
               وكيف تبدأ الخطوات بسهولة.
+              ولخيارات السيارات التشليح والسكراب، اطّلع على{" "}
+              <Link
+                href="/blog/tashleeh-makkah"
+                className="text-[#0284C7] underline font-semibold"
+              >
+                شراء سيارات تشليح في مكة
+              </Link>
+              .
             </p>
             <p>
               ما تحتاج تصلح السيارة أو تنقلها بنفسك قبل التواصل. أرسل صورًا

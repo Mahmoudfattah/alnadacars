@@ -221,6 +221,16 @@ export default function MakkahLandingPage() {
               </Link>{" "}
               (سواء كانت الاستمارة سارية أو منتهية).
             </p>
+            <p className="mt-3 text-sm sm:text-base leading-relaxed text-slate-600 max-w-3xl">
+              للمزيد عن السيارات التشليح والسكراب، تعرّف على{" "}
+              <Link
+                href="/blog/tashleeh-makkah"
+                className="text-[#0284C7] underline font-semibold"
+              >
+                شراء سيارات تشليح في مكة
+              </Link>
+              .
+            </p>
 
             {/* CTA Buttons */}
             <div className="mt-8 flex flex-col sm:flex-row items-center gap-4">
