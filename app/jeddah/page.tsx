@@ -223,6 +223,14 @@ export default function JeddahLandingPage() {
                 إسقاط اللوحات الفوري عبر أبشر
               </Link>{" "}
               (سواء كانت الاستمارة سارية أو منتهية).
+              للمزيد عن سيارات التشليح والسكراب،{" "}
+              <Link
+                href="/blog/tashleeh-jeddah"
+                className="text-[#0284C7] underline font-semibold"
+              >
+                شراء سيارات تشليح في جدة
+              </Link>
+              .
               <Link
                 href="/blog/buy-damaged-cars"
                 className="text-[#0284C7] underline font-semibold"
