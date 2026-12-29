@@ -190,6 +190,14 @@ export default function BuyDamagedCarsArticle() {
               داخل المدن، ونرتب الموعد بعد مراجعة الصور ومعلومات المركبة.
               للتواصل والمتابعة يمكنك مراسلتنا على واتساب {PHONE_DISPLAY}
               وأرسل صورًا حديثة للسيارة ومكانها وحالة الاستمارة إن توفرت.
+              إذا كان العطل ميكانيكيًا أو كهربائيًا، راجع{" "}
+              <Link
+                href="/blog/buy-broken-cars"
+                className="text-[#0284C7] underline font-semibold"
+              >
+                شراء سيارات متعطلة
+              </Link>
+              .
             </p>
           </div>
 

@@ -18,6 +18,7 @@ const PAGE_LABELS: Record<string, string> = {
   "/blog/tashleeh-taif": "دليل شراء تشليح الطائف",
   "/blog/tashleeh-makkah": "دليل شراء تشليح مكة",
   "/blog/tashleeh-jeddah": "دليل شراء تشليح جدة",
+  "/blog/buy-broken-cars": "دليل شراء السيارات المتعطلة",
 };
 
 function getPageLabel(pathname: string, pageTitle = "") {

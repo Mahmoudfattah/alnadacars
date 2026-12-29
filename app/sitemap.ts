@@ -113,5 +113,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly",
       priority: 0.75,
     },
+    {
+      url: `${baseUrl}/blog/buy-broken-cars`,
+      lastModified: new Date("2026-12-29"),
+      changeFrequency: "monthly",
+      priority: 0.75,
+    },
   ];
 }
