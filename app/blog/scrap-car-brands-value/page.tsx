@@ -329,6 +329,14 @@ export default function ScrapCarBrandsValueArticle() {
                 والضرر إن أمكن، تساعد على تقديم تقييم أولي أدق. لا يوجد سعر
                 ثابت ينطبق على كل السيارات، ويُحدد العرض بعد مراجعة التفاصيل
                 ومعاينة المركبة عند الحاجة والاتفاق بين الطرفين.
+                لبيع السيارة مباشرة، يمكنك الاطلاع على{" "}
+                <Link
+                  href="/blog/buy-scrap-cars"
+                  className="text-[#0284C7] underline font-semibold"
+                >
+                  شراء سيارات سكراب
+                </Link>
+                .
               </p>
             </section>
 

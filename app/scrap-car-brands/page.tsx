@@ -195,6 +195,13 @@ export default function ScrapCarBrandsPage() {
               >
                 أكثر ماركات السيارات السكراب طلبًا وقيمتها
               </Link>
+              .{" "}لخدمات شراء السيارة وحالتها، اطّلع على{" "}
+              <Link
+                href="/blog/buy-scrap-cars"
+                className="text-[#0284C7] underline font-semibold"
+              >
+                شراء سيارات سكراب
+              </Link>
               .
             </p>
 
